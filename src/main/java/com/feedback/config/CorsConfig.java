@@ -12,7 +12,7 @@ public class CorsConfig {
     public CorsFilter corsFilter() {
         CorsConfiguration config = new CorsConfiguration();
         config.setAllowCredentials(true);
-        config.addAllowedOrigin("*"); // allow frontend
+        config.addAllowedOrigin("https://feedback-frontend-lx4q.onrender.com"); // allow frontend
         config.addAllowedHeader("*");
         config.addAllowedMethod("*");
 
